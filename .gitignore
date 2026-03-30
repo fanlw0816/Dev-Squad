@@ -53,9 +53,15 @@ Thumbs.db
 # Docker
 *.log
 
-# Session state (ephemeral)
-production/session-state/
-production/session-logs/
+# Session state (ephemeral user data)
+production/session-state/checkpoints/
+production/session-logs/*.md
+production/session-logs/*.txt
+
+# Keep templates
+!production/session-state/active.md
+!production/session-logs/README.md
+!production/session-state/checkpoints/.gitkeep
 
 # Secrets
 secrets/
